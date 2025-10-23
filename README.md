@@ -40,7 +40,7 @@ Capable of item delivery, voice interaction, and real-time environment response.
 A compact eco-robot that cleans homes, regulates humidity, and operates on renewable solar energy.  
 
 ### 🔹 **Biodegradable Blood Group Test Kit**  
-A one-use bio-medical innovation recognized by **CSIR-IITR**.  
+A one-use bio-medical innovation 1st runner-up by **CSIR-IITR**.  
 After use, the kit decomposes naturally and allows a plant to grow — merging healthcare and sustainability.  
 
 ### 🔹 **Automated Solar Drip Irrigation System**  
