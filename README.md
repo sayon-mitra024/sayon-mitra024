@@ -63,7 +63,7 @@ Arduino-based smart irrigation with dual manual/automatic modes, moisture sensin
 ---
 
 ## 📈 GitHub Stats  
-![Sayon's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight)
+![Sayon's GitHub stats](https://github-readme-stats.vercel.app/api?username=sayon-mitra024&show_icons=true&theme=tokyonight)
 
 ---
 
